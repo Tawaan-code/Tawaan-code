@@ -35,21 +35,25 @@ Aiming for a career as a DevOps / Cloud Engineer.
 ## Selected Projects
 
 **[Employee Management & Salary Analytics](https://github.com/Tawaan-code/Std6730202131IPFinal202)**
+
 Full-stack web and mobile system with authentication, validated CRUD,
 and K-means clustering that groups employees into salary tiers from live database data.
 `Node.js` `Express` `MySQL` `React Native`
 
 **[TaskFlow](https://github.com/Tawaan-code/workshop_web_apps)**
+
 To-do REST API built on .NET 10 Minimal APIs with OpenAPI 3.1 docs (Swagger, Scalar)
 and a web UI with dark and light mode.
 `C#` `ASP.NET Core` `EF Core`
 
 **[FER2013 Emotion Recognition](https://github.com/Tawaan-code/FER2013-Week3)**
+
 CNN that classifies facial expressions into 7 emotions. Compared a baseline against
 class-weighted training to handle class imbalance, then exported both models to TFLite.
 `Keras` `TensorFlow Lite`
 
 **[Cloud Product APIs to K-means](https://github.com/Tawaan-code/w7_k-mean)**
+
 Collects product data from three cloud-hosted HTTP APIs, converts each item into
 a [price, stock] vector, and clusters it with scikit-learn.
 `Python` `scikit-learn`
