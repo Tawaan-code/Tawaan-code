@@ -12,13 +12,25 @@ Aiming for a career as a DevOps / Cloud Engineer.
 
 ## Tech Stack
 
-| Area | Tools |
-|---|---|
-| Languages | Python, TypeScript, JavaScript, C# |
-| Backend | Node.js (Express), ASP.NET Core Minimal API, MySQL, EF Core |
-| Frontend & Mobile | React Native (Expo), Vite, HTML/CSS |
-| Machine Learning | TensorFlow / Keras, TensorFlow Lite, scikit-learn |
-| DevOps (in progress) | Git, Docker, GitHub Actions, GCP, Terraform, Kubernetes |
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,ts,js,cs" alt="Python, TypeScript, JavaScript, C#" />
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,mysql" alt="Node.js, Express, .NET, MySQL" />
+
+**Frontend & Mobile**
+
+<img src="https://skillicons.dev/icons?i=react,vite,html,css" alt="React Native, Vite, HTML, CSS" />
+
+**Machine Learning**
+
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn" alt="TensorFlow, scikit-learn" />
+
+**DevOps (in progress)**
+
+<img src="https://skillicons.dev/icons?i=git,docker,githubactions,gcp,terraform,kubernetes" alt="Git, Docker, GitHub Actions, Google Cloud, Terraform, Kubernetes" />
 
 ## Selected Projects
 
